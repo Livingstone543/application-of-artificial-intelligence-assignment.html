@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Applications of Artificial Intelligence</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #e0e0e0;
+            padding: 40px 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 1000px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border-radius: 30px;
+            padding: 50px 45px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            text-align: center;
+            background: linear-gradient(135deg, #00d2ff, #3a7bd5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #aaa;
+            font-size: 1rem;
+            letter-spacing: 2px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            padding-bottom: 25px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 1.9rem;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            color: #fff;
+            border-left: 5px solid #3a7bd5;
+            padding-left: 18px;
+        }
+
+        h2 .emoji {
+            -webkit-text-fill-color: initial;
+            color: #fff;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            color: #c8d6e5;
+        }
+
+        p {
+            line-height: 1.8;
+            color: #cfd8e6;
+            margin-bottom: 14px;
+            font-size: 1.05rem;
+        }
+
+        ul {
+            padding-left: 25px;
+            margin-bottom: 16px;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+            color: #cfd8e6;
+            font-size: 1.02rem;
+        }
+
+        .highlight-box {
+            background: rgba(58, 123, 213, 0.12);
+            border: 1px solid rgba(58, 123, 213, 0.25);
+            border-radius: 16px;
+            padding: 20px 25px;
+            margin: 20px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0 15px;
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        th {
+            background: #3a7bd5;
+            color: #fff;
+            font-weight: 600;
+            padding: 14px 12px;
+            text-align: left;
+        }
+
+        td {
+            background: rgba(255, 255, 255, 0.04);
+            padding: 13px 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #3a7bd5;
+            color: #fff;
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 3px 12px;
+            border-radius: 30px;
+            letter-spacing: 0.5px;
+            margin-right: 6px;
+        }
+
+        .tech-tag {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 3px 14px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            color: #b0c4de;
+            margin: 3px 4px 3px 0;
+        }
+
+        .conclusion {
+            background: linear-gradient(135deg, rgba(0, 210, 255, 0.08), rgba(58, 123, 213, 0.08));
+            border-radius: 16px;
+            padding: 28px 30px;
+            margin-top: 40px;
+            border: 1px solid rgba(58, 123, 213, 0.2);
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #777;
+            margin-top: 35px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding-top: 22px;
+        }
+
+        @media (max-width: 650px) {
+            .container {
+                padding: 28px 18px;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            h2 {
+                font-size: 1.5rem;
+            }
+            table {
+                font-size: 0.85rem;
+            }
+            th,
+            td {
+                padding: 10px 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <h1>🧠 Applications of Artificial Intelligence</h1>
+        <div class="subtitle">Welcome to the World of AI — A Detailed Overview</div>
+
+        <!-- ===== INTRODUCTION ===== -->
+        <p><strong>Artificial Intelligence (AI)</strong> has transformed the way we live, work, and interact with technology. From voice assistants to self-driving cars, AI is everywhere. This document explores two major applications of AI: <strong>Google Translate</strong> and <strong>Self-Driving Cars</strong>.</p>
+
+        <!-- ===== SECTION 1: GOOGLE TRANSLATE ===== -->
+        <h2>🌐 1. Google Translate — AI-Powered Language Translation</h2>
+
+        <h3>🔍 What is it?</h3>
+        <p>Google Translate is a free multilingual translation service developed by Google. It translates text, speech, images, and even entire websites between over <strong>100 languages</strong>.</p>
+
+        <h3>⚙️ How does it use AI?</h3>
+        <p>Google Translate uses <strong>Neural Machine Translation (NMT)</strong>, a deep learning technique that:</p>
+        <ul>
+            <li>Translates whole sentences at once (not word-by-word)</li>
+            <li>Understands context and grammar</li>
+            <li>Learns from millions of translated examples</li>
+            <li>Improves over time with more data</li>
+        </ul>
+
+        <h3>✨ Key Features</h3>
+        <div class="highlight-box">
+            <ul>
+                <li><strong>Text Translation</strong> — Translate typed text between languages</li>
+                <li><strong>Voice Translation</strong> — Speak and get instant translation</li>
+                <li><strong>Image Translation</strong> — Use camera to translate text in images</li>
+                <li><strong>Offline Mode</strong> — Download languages for offline use</li>
+                <li><strong>Conversation Mode</strong> — Real-time bilingual conversation</li>
+            </ul>
+        </div>
+
+        <h3>🧪 AI Technologies Used</h3>
+        <div>
+            <span class="tech-tag">🧠 Neural Machine Translation (NMT)</span>
+            <span class="tech-tag">📖 Natural Language Processing (NLP)</span>
+            <span class="tech-tag">⚡ Deep Learning</span>
+            <span class="tech-tag">👁️ Computer Vision</span>
+        </div>
+
+        <h3>💡 Impact</h3>
+        <ul>
+            <li>Breaks language barriers globally</li>
+            <li>Helps travelers, students, and businesses</li>
+            <li>Enables communication across cultures</li>
+            <li>Used by over <strong>500 million people daily</strong></li>
+        </ul>
+
+        <!-- ===== SECTION 2: SELF-DRIVING CARS ===== -->
+        <h2>🚗 2. Self-Driving Cars — AI on the Road</h2>
+
+        <h3>🔍 What is it?</h3>
+        <p>Self-driving cars (autonomous vehicles) use AI to navigate and drive without human intervention. Companies like <strong>Tesla, Waymo, and Uber</strong> are leading this revolution.</p>
+
+        <h3>⚙️ How does it use AI?</h3>
+        <p>Self-driving cars use a combination of AI technologies:</p>
+        <ul>
+            <li><strong>Computer Vision</strong> — Identifies objects (pedestrians, traffic signs, other vehicles)</li>
+            <li><strong>Sensor Fusion</strong> — Combines data from cameras, radar, and LiDAR</li>
+            <li><strong>Deep Learning</strong> — Learns driving patterns from millions of miles of data</li>
+            <li><strong>Reinforcement Learning</strong> — Makes decisions based on rewards and penalties</li>
+        </ul>
+
+        <h3>🔧 Key Components</h3>
+        <div class="highlight-box">
+            <ul>
+                <li><strong>Cameras</strong> — Capture visual information</li>
+                <li><strong>LiDAR</strong> — Measures distances using laser light</li>
+                <li><strong>Radar</strong> — Detects objects and their speed</li>
+                <li><strong>GPS</strong> — Provides location and navigation</li>
+                <li><strong>AI Brain</strong> — Processes all data and makes decisions</li>
+            </ul>
+        </div>
+
+        <h3>🧪 AI Technologies Used</h3>
+        <div>
+            <span class="tech-tag">👁️ Computer Vision</span>
+            <span class="tech-tag">🧠 Deep Learning (CNNs)</span>
+            <span class="tech-tag">🎯 Reinforcement Learning</span>
+            <span class="tech-tag">🔗 Sensor Fusion</span>
+            <span class="tech-tag">🗺️ Path Planning Algorithms</span>
+        </div>
+
+        <h3>💡 Impact</h3>
+        <ul>
+            <li>Reduces human error (cause of <strong>94%</strong> of accidents)</li>
+            <li>Provides mobility for elderly and disabled</li>
+            <li>Reduces traffic congestion</li>
+            <li>Lowers carbon emissions with efficient driving</li>
+            <li>Saves millions of lives annually</li>
+        </ul>
+
+        <!-- ===== COMPARISON TABLE ===== -->
+        <h2>📊 Comparison Table</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Aspect</th>
+                    <th>Google Translate</th>
+                    <th>Self-Driving Cars</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Primary AI Technique</strong></td>
+                    <td>Neural Machine Translation</td>
+                    <td>Computer Vision + Deep Learning</td>
+                </tr>
+                <tr>
+                    <td><strong>Input</strong></td>
+                    <td>Text, Speech, Images</td>
+                    <td>Camera, LiDAR, Radar, GPS</td>
+                </tr>
+                <tr>
+                    <td><strong>Output</strong></td>
+                    <td>Translated Text / Speech</td>
+                    <td>Driving Actions (Steer, Brake, Accelerate)</td>
+                </tr>
+                <tr>
+                    <td><strong>Key Challenge</strong></td>
+                    <td>Understanding Context</td>
+                    <td>Safety in Unpredictable Situations</td>
+                </tr>
+                <tr>
+                    <td><strong>Real-World Use</strong></td>
+                    <td>500M+ daily users</td>
+                    <td>Tesla, Waymo, Uber</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- ===== CONCLUSION ===== -->
+        <div class="conclusion">
+            <h2 style="margin-top:0; border-left-color:#00d2ff;">🎯 Conclusion</h2>
+            <p style="font-size:1.1rem;">AI is transforming every industry. Google Translate connects the world by breaking language barriers, while self-driving cars promise to make roads safer and more efficient. Both applications demonstrate the incredible potential of AI to solve real-world problems and improve human lives.</p>
+            <p style="margin-top:12px;">As AI continues to evolve, we can expect even more groundbreaking applications in healthcare, education, finance, and beyond.</p>
+        </div>
+
+        <div class="footer">
+            📚 Project Submission — Applications of Artificial Intelligence &bull; June 2026
+        </div>
+
+    </div>
+</body>
+</html>
